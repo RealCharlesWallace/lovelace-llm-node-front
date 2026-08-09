@@ -1,0 +1,112 @@
+[
+  {
+    "id": "prop-101",
+    "address": "421 Culver Blvd, Culver City, CA 90232",
+    "neighborhood": "Culver City",
+    "price": 1450000,
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "sqft": 1850,
+    "description": "Charming updated Spanish single-family home in prime Culver City. Features 3 spacious bedrooms, 2 remodeled baths, private lush backyard with citrus trees, hardware floors, and updated kitchen with quartz countertops.",
+    "amenities": ["Yard", "Garage", "Updated Kitchen", "Central AC"]
+  },
+  {
+    "id": "prop-102",
+    "address": "1204 Main St, Venice, CA 90291",
+    "neighborhood": "Venice",
+    "price": 2890000,
+    "bedrooms": 4,
+    "bathrooms": 3.5,
+    "sqft": 2600,
+    "description": "Modern architectural coastal home 3 blocks from Venice Beach. High ceilings, open floor plan, rooftop deck with ocean views, sub-zero appliances, polished concrete floors.",
+    "amenities": ["Rooftop Deck", "Ocean View", "Smart Home", "Solar"]
+  },
+  {
+    "id": "prop-103",
+    "address": "834 Ocean Ave #4B, Santa Monica, CA 90403",
+    "neighborhood": "Santa Monica",
+    "price": 1250000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "sqft": 1300,
+    "description": "Luxury condo across from Palisade Park with ocean breezes. Open living space, balcony, master suite with walk-in closet, 24-hr concierge and subterranean parking.",
+    "amenities": ["Concierge", "Ocean View", "Balcony", "Pool"]
+  },
+  {
+    "id": "prop-104",
+    "address": "742 Green Valley Rd, Pasadena, CA 91105",
+    "neighborhood": "Pasadena",
+    "price": 1890000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "sqft": 3100,
+    "description": "Mid-century ranch in San Rafael hills. Expansive mountain views, swimming pool, sprawling lawn, master suite, fireplaces, award-winning school district.",
+    "amenities": ["Pool", "Mountain View", "Fireplace", "Large Lot"]
+  },
+  {
+    "id": "prop-105",
+    "address": "512 N Croft Ave, West Hollywood, CA 90048",
+    "neighborhood": "West Hollywood",
+    "price": 2350000,
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "sqft": 2100,
+    "description": "Ultra-sleek contemporary home steps from Melrose & West Third. Designer finishes, private plunge pool, outdoor kitchen, smart home automation.",
+    "amenities": ["Plunge Pool", "Outdoor Kitchen", "Smart Home", "Gated"]
+  },
+  {
+    "id": "prop-106",
+    "address": "1530 S Saltair Ave, Brentwood, CA 90025",
+    "neighborhood": "Brentwood",
+    "price": 1695000,
+    "bedrooms": 3,
+    "bathrooms": 2.5,
+    "sqft": 1950,
+    "description": "Cape Cod style townhouse in West LA/Brentwood border. Light & bright corner unit, dual master suites, private patio, gated security garage.",
+    "amenities": ["Private Patio", "Dual Masters", "Fireplace", "Garage"]
+  },
+  {
+    "id": "prop-107",
+    "address": "2210 Sunset Crest Dr, Hollywood Hills, CA 90046",
+    "neighborhood": "Hollywood Hills",
+    "price": 3190000,
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "sqft": 3400,
+    "description": "Stunning hillside estate with panoramic city lights views. Infinity edge pool, floor-to-ceiling glass walls, luxury chef's kitchen, media room.",
+    "amenities": ["Infinity Pool", "City Views", "Media Room", "Wine Cellar"]
+  },
+  {
+    "id": "prop-108",
+    "address": "910 S Grand Ave #1202, Downtown LA, CA 90015",
+    "neighborhood": "Downtown LA",
+    "price": 795000,
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "sqft": 1180,
+    "description": "Sleek high-rise loft in South Park district. Skyline views, floor-to-ceiling windows, modern kitchen, rooftop pool, fitness center, EV charging.",
+    "amenities": ["Rooftop Pool", "Gym", "EV Charging", "Skyline Views"]
+  },
+  {
+    "id": "prop-109",
+    "address": "3841 Dunleer Dr, Cheviot Hills, CA 90064",
+    "neighborhood": "Cheviot Hills",
+    "price": 2490000,
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "sqft": 2800,
+    "description": "Traditional single family home near golf course. Expansive backyard with mature trees, updated kitchen, formal dining, solar panels.",
+    "amenities": ["Golf Neighbor", "Solar", "Large Yard", "Bonus Room"]
+  },
+  {
+    "id": "prop-110",
+    "address": "1842 N Fuller Ave #205, Hollywood, CA 90046",
+    "neighborhood": "Hollywood",
+    "price": 549000,
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "sqft": 750,
+    "description": "Starter condo next to Runyon Canyon. Open living room, private balcony, pool, assigned parking. Perfect for first-time buyers.",
+    "amenities": ["Runyon Access", "Pool", "Balcony", "Low HOA"]
+  }
+]
